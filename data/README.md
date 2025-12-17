@@ -1,0 +1,1 @@
+Default folder for all generated data files (like .csv and .db)

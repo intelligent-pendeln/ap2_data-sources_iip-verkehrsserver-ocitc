@@ -1,0 +1,9 @@
+__pycache__/
+*$py.class
+
+*.db
+config/ids/internal
+
+config/credentials.json
+config/influx_credentials.json
+data/*.csv  

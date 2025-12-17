@@ -1,0 +1,4 @@
+influxdb_client
+tqdm
+xmltodict
+zeep
